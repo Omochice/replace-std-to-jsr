@@ -1,5 +1,5 @@
 import { as, is } from "jsr:@core/unknownutil@4.3.0";
-import type { StringLiteral } from "npm:ts-morph@23.0.0";
+import type { StringLiteral } from "npm:ts-morph@29.1.0";
 
 export type Dependency = {
   specifier: string;
